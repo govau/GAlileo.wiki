@@ -8,3 +8,109 @@ __12 Month Browser Daily Snapshot__
 | Paragraph   | Text        | Header      | Title       |Title       |
 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi
+
+__12 Month Browser Version Daily Snapshot__
+
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_ver_snapshot_12months_daily_doi
+
+__12 Month Browser Version Daily Snapshot__
+
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_ver_snapshot_12months_daily_doi
+
+__12 Month Device Brand Daily Snapshot__
+
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicebrand_snapshot_12months_daily_doi
+
+
+__12 Month Device Category Daily Snapshot__
+
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicecategory_snapshot_12months_daily_doi
+
+
+__12 Month Operating System Daily Snapshot__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_snapshot_12months_daily_doi
+
+__12 Month Operating System Version Daily Snapshot__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_ver_snapshot_12months_daily_doi
+
+__12 Month Screen Resolution Daily Snapshot__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_screen_res_snapshot_12months_daily_doi
+
+__90 Day Unique Visitors Daily Snapshot__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_unique_visitors_snapshot_90days_daily_doi
+
+__90 Day Unique Visitors Hourly Split Week Snapshot__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_unique_visitors_snapshot_90days_daily_doi
+
+__Website Count__
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |            |
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
+
+https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_websites_count_doi
