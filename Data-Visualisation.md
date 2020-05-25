@@ -2,10 +2,11 @@ __12 Month Browser Daily Snapshot__
 
 | Field Name     | Description | Data Type      | Required |Technical |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Device_Browser     | Title       | String      | Title       |            |
+| Month_year   | Text        | Header      | Title       |Title       |
+| Browser_count     | Title       | Integer      | Title       |Title       |
+| Percent_month   | Text        | Integer      | Title       |Title       |
+| Post_stamp   | Text        | Date_stamp      | Title       |Title       |
 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi
 
