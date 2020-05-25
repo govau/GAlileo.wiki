@@ -1,8 +1,8 @@
 __12 Month Browser Daily Snapshot__
 
-| Field Name     | Description | Data Type      | Required |Technical |
-| ----------- | ----------- | ----------- | ----------- |----------- |
-| Device_Browser     | Title       | String      | Title       |            |
+| Field Name     | Description | Data Type      | Required |
+| ----------- | ----------- | ----------- | ----------- |
+| Device_Browser     | Title       | String      | Title       | 
 | Month_year   | Text        | Header      | Title       |Title       |
 | Browser_count     | Title       | Integer      | Title       |Title       |
 | Percent_month   | Text        | Integer      | Title       |Title       |
