@@ -1,8 +1,8 @@
 
 
-| Field Name     | Description | Data Type      | Required |
-| ----------- | ----------- | ----------- | ----------- |
-| Header      | Title       | Header      | Title       |
-| Paragraph   | Text        | Header      | Title       |
-| Header      | Title       | Header      | Title       |
-| Paragraph   | Text        | Header      | Title       |
+| Field Name     | Description | Data Type      | Required |Technical |
+| ----------- | ----------- | ----------- | ----------- |----------- |
+| Header      | Title       | Header      | Title       |https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi|
+| Paragraph   | Text        | Header      | Title       |Title       |
+| Header      | Title       | Header      | Title       |Title       |
+| Paragraph   | Text        | Header      | Title       |Title       |
