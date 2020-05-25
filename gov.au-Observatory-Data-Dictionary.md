@@ -1,1 +1,1 @@
-ipso
+We are publishing our data dictionary to foster greater use of web analytics with our subscribers and our peers. 
