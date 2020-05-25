@@ -42,16 +42,17 @@ __Data Source:__ Google Analytics
 __Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicebrand_snapshot_12months_daily_doi
 
 
-__12 Month Device Category Daily Snapshot__
-
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Device_Category     | Category of Device       | String      | No       | Yes           |
+| Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
+| Device_Category_count     | Numbers of each Device Category      | Integer      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
 
-https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicecategory_snapshot_12months_daily_doi
+__Data Source:__ Google Analytics
+
+__Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicecategory_snapshot_12months_daily_doi
 
 
 __12 Month Operating System Daily Snapshot__
