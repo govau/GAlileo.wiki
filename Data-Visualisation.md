@@ -42,6 +42,7 @@ __Data Source:__ Google Analytics
 __Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_devicebrand_snapshot_12months_daily_doi
 
 
+__12 Month Device Category Daily Snapshot__
 | Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Device_Category     | Category of Device       | String      | No       | Yes           |
@@ -58,12 +59,15 @@ __Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_script
 __12 Month Operating System Daily Snapshot__
 | Field Name     | Description | Data Type      | Required |Technical |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Device_opsys     | Category of Device operating system       | String      | No       | Yes           |
+| Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
+| Device_Opsys_count     | Numbers of each Device operating system      | Integer      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
 
-https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_snapshot_12months_daily_doi
+__Data Source:__ Google Analytics
+
+__Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_snapshot_12months_daily_doi
 
 __12 Month Operating System Version Daily Snapshot__
 | Field Name     | Description | Data Type      | Required |Technical |
