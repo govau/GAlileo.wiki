@@ -8,7 +8,8 @@ __12 Month Browser Daily Snapshot__
 | Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
 | Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
 
-https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi
+Source of Truth: Google Analytics
+Script location: https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi
 
 __12 Month Browser Version Daily Snapshot__
 
