@@ -2,11 +2,11 @@ __12 Month Browser Daily Snapshot__
 
 | Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Device_Browser     | Title       | String      | No       | Yes           |
-| Month_year   | Text        | Header      | Title       |No       | Yes          |
-| Browser_count     | Title       | Integer      | Title       |No       | Yes          |
-| Percent_month   | Text        | Integer      | Title       |No       | Yes           |
-| Post_stamp   | Text        | Date_stamp      | Title       |No       | Yes          |
+| Device_Browser     | Name of Browser       | String      | No       | Yes           |
+| Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
+| Browser_count     | Numbers of Browser       | Integer      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_browser_snapshot_12months_daily_doi
 
