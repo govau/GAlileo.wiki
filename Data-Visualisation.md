@@ -57,7 +57,7 @@ __Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_script
 
 
 __12 Month Operating System Daily Snapshot__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Device_opsys     | Category of Device operating system       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
@@ -70,7 +70,7 @@ __Data Source:__ Google Analytics
 __Script Location:__ https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_snapshot_12months_daily_doi
 
 __12 Month Operating System Version Daily Snapshot__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Device_opsys_ver     | Category of Device operating system       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
@@ -84,7 +84,7 @@ __Script Location:__
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_opsystem_ver_snapshot_12months_daily_doi
 
 __12 Month Screen Resolution Daily Snapshot__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Device_screen_res     | Category of Device screen resolution       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
@@ -98,31 +98,41 @@ __Script Location:__
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_screen_res_snapshot_12months_daily_doi
 
 __90 Day Unique Visitors Daily Snapshot__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Total_visitors     | total visitors     | String      | No       | Yes           |
+| Unique_visitors   | Approximate unique visitors      | String      | No       |Yes       |
+| Posted_timestamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Visit_date   | Time of observation        | Integer     | No       |Yes       | 
+
+__Data Source:__ Google Analytics
+
+__Script Location:__ 
 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_unique_visitors_snapshot_90days_daily_doi
 
 __90 Day Unique Visitors Hourly Split Week Snapshot__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Total_visitors     | Total visitors by domain       | Integer      | No       | Yes           |
+| Unique_visitors     | unique visitors by domain       | Integer      | No       | Yes           |
+| Unique_visitors_approx   | Aggregate total visitors       | Integer      | No       |Yes       |
+| Visit_hour   | Hour of observation        | Integer      | No       |Yes       | 
+| Visit_date   | Day of observation        | Character      | No       |Yes       | 
+| Posted_timestamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+__Data Source:__ Google Analytics
+
+__Script Location:__ 
 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_unique_visitors_snapshot_90days_daily_doi
 
 __Website Count__
-| Field Name     | Description | Data Type      | Required |Technical |
+| Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
-| Header      | Title       | Header      | Title       |            |
-| Paragraph   | Text        | Header      | Title       |Title       |
-| Header      | Title       | Header      | Title       |Title       |
-| Paragraph   | Text        | Header      | Title       |Title       |
+| Registered_domain_count     | Total number of websites       | Integer      | No       | Yes       |
+| Agency_count   | Text        | Total number of Agencies      | No       |Yes       |
+| Post_stamp      | Date of check       | Time Stamp      | No       |Yes       |
+__Data Source:__ Google Analytics
 
+__Script Location:__ 
 https://github.com/govau/GAlileo/blob/master/dags/bq_scripts_project_ursa_major/dta_sql_websites_count_doi
