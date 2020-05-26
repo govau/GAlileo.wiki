@@ -132,6 +132,8 @@ __Website Count__
 | Registered_domain_count     | Total number of websites       | Integer      | No       | Yes       |
 | Agency_count   | Text        | Total number of Agencies      | No       |Yes       |
 | Post_stamp      | Date of check       | Time Stamp      | No       |Yes       |
+
+
 __Data Source:__ Google Analytics
 
 __Script Location:__ 
