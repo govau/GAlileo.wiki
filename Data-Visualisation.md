@@ -20,8 +20,8 @@ __12 Month Browser Version Daily Snapshot__
 | Device_Browser_version     | Name of Browser       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Browser_count     | Numbers of Browser       | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -34,8 +34,8 @@ __12 Month Device Brand Daily Snapshot__
 | Device_Brand     | Name of Device       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Device_count     | Numbers of Device       | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -48,8 +48,8 @@ __12 Month Device Category Daily Snapshot__
 | Device_Category     | Category of Device       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Device_Category_count     | Numbers of each Device Category      | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -62,8 +62,8 @@ __12 Month Operating System Daily Snapshot__
 | Device_opsys     | Category of Device operating system       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Device_Opsys_count     | Numbers of each Device operating system      | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -75,8 +75,8 @@ __12 Month Operating System Version Daily Snapshot__
 | Device_opsys_ver     | Category of Device operating system       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Device_Opsys_ver_count     | Numbers of each Device operating system      | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -89,8 +89,8 @@ __12 Month Screen Resolution Daily Snapshot__
 | Device_screen_res     | Category of Device screen resolution       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Screen_res_count     | Numbers of each screen_resolution      | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -102,8 +102,8 @@ __90 Day Unique Visitors Daily Snapshot__
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Total_visitors     | total visitors     | String      | No       | Yes           |
 | Unique_visitors   | Approximate unique visitors      | String      | No       |Yes       |
-| Posted_timestamp   | Time of observation        | Date_stamp      | No       |Yes       | 
-| Visit_date   | Time of observation        | Integer     | No       |Yes       | 
+| Posted_timestamp   | Time of observation        | Timestamp      | No       |Yes       | 
+| Visit_date   | Date of observation        | Integer     | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
@@ -119,7 +119,7 @@ __90 Day Unique Visitors Hourly Split Week Snapshot__
 | Unique_visitors_approx   | Aggregate total visitors       | Integer      | No       |Yes       |
 | Visit_hour   | Hour of observation        | Integer      | No       |Yes       | 
 | Visit_date   | Day of observation        | Character      | No       |Yes       | 
-| Posted_timestamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Posted_timestamp   | Time of observation        | Timestamp      | No       |Yes       | 
 __Data Source:__ Google Analytics
 
 __Script Location:__ 
