@@ -5,8 +5,8 @@ __12 Month Browser Daily Snapshot__
 | Device_Browser     | Name of Browser       | String      | No       | Yes           |
 | Month_year   | Observation Month & Year       | Header      | No       |Yes       | 
 | Browser_count     | Numbers of Browser       | Integer      | No       |Yes       | 
-| Percent_month   | Percent of the total amount        | Integer      | No       |Yes       | 
-| Post_stamp   | Time of observation        | Date_stamp      | No       |Yes       | 
+| Percent_month   | Percent of the total amount        | Numeric      | No       |Yes       | 
+| Post_stamp   | Time of observation        | Timestamp      | No       |Yes       | 
 
 __Data Source:__ Google Analytics
 
