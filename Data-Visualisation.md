@@ -130,7 +130,7 @@ __Website Count__
 | Field Name     | Description | Data Type      | Required |Nullable |
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | Registered_domain_count     | Total number of websites       | Integer      | No       | Yes       |
-| Agency_count   | Text        | Total number of Agencies      | No       |Yes       |
+| Agency_count   | Total number of Agencies        | Integer     | No       |Yes       |
 | Post_stamp      | Date of check       | Time Stamp      | No       |Yes       |
 
 
